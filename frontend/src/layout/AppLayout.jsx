@@ -19,6 +19,7 @@ import {
 
 import { useAuth } from "../context/AuthContext";
 import Brand from "../components/Brand";
+import ThreadLineMascot from "../components/ThreadLineMascot";
 import "./AppLayout.css";
 
 const navigation = [
@@ -184,6 +185,7 @@ export default function AppLayout() {
   return (
     <>
       <AmbientBackground />
+      <ThreadLineMascot />
 
       <div className="app-shell">
         {mobileOpen && (
